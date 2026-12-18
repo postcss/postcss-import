@@ -236,6 +236,11 @@ postcss()
 
 This is mainly for use by postcss runners that implement file watching.
 
+For direct file imports resolved through `path`, the default resolver also
+reports missing files that would take precedence, including candidates with
+an implicit `.css` extension. These messages use `type: "missing-dependency"`
+so supporting runners can rebuild when an override is created.
+
 ---
 
 ## CONTRIBUTING
